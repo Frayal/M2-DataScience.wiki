@@ -1,2 +1,4 @@
 Welcome to the M2-DataScience wiki!
-![Important Rule](https://www.google.fr/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiDt-iovvvdAhWux4UKHRyMA34QjRx6BAgBEAU&url=https%3A%2F%2Fme.me%2Fi%2Fin-case-of-fire-o-git-commit-git-push-leave-18646649&psig=AOvVaw1AqTWUnNrbd2CufFNKgt0T&ust=1539247390441588)
+
+
+![](https://github.com/Frayal/M2-DataScience/blob/master/t%C3%A9l%C3%A9chargement.png)
